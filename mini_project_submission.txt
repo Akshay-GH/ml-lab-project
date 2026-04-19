@@ -1,0 +1,94 @@
+Mini Project: IPL Data Analysis Using Python and Pandas
+
+Objective:
+To analyze IPL match, player, and ball-by-ball delivery datasets using Python and pandas, and extract meaningful insights through data cleaning, filtering, merging, reshaping, and visualization.
+
+Project Title:
+Python Implementation on Analysis of IPL Datasets
+
+Team Members:
+1. [Add Member Name]
+2. [Add Member Name]
+3. [Add Member Name]
+
+Software Requirements:
+1. Python 3.11
+2. pandas
+3. matplotlib
+4. seaborn
+5. VS Code (or any Python IDE)
+
+Theoretical Background:
+This project applies data analysis concepts on IPL datasets. Pandas is used for structured data operations such as loading CSV files, checking null values, filtering rows, joining tables, and aggregating data. Groupby and pivot_table are used to reshape and summarize data. Basic visual analytics is done using matplotlib and seaborn to represent batting performance and team wins.
+
+Project Methodology:
+1. Data Loading:
+   Loaded matches.csv, players.csv, and deliveries.csv using pandas.read_csv().
+2. Data Cleaning:
+   Used isnull().sum() to identify missing values.
+   Applied fillna() for categorical fields and dropna() for essential delivery fields.
+3. Data Filtering:
+   Filtered matches won by CSK.
+   Filtered players where role contains Batsman.
+   Filtered deliveries where runs > 4.
+4. Data Merging:
+   Merged matches with deliveries using match_id.
+   Merged players with deliveries using batsman and player_name.
+5. Data Reshaping:
+   Used groupby() to compute total runs by batsman.
+   Used pivot_table() to compute team-wise total runs.
+6. Data Analysis:
+   Identified top 5 batsmen by runs.
+   Found team with most wins.
+   Calculated average runs per match.
+7. Visualization:
+   Created bar charts for top batsmen runs and wins by team.
+
+Sample Source Code:
+from pathlib import Path
+import pandas as pd
+
+base_path = Path(__file__).resolve().parent
+matches_df = pd.read_csv(base_path / "matches.csv")
+players_df = pd.read_csv(base_path / "players.csv")
+deliveries_df = pd.read_csv(base_path / "deliveries.csv")
+
+# Filter matches won by CSK
+csk_wins = matches_df[matches_df["winner"].str.upper() == "CSK"]
+
+# Top batsmen by runs
+total_runs_by_batsman = (
+    deliveries_df.groupby("batsman", as_index=False)["runs"]
+    .sum()
+    .sort_values(by="runs", ascending=False)
+)
+print(total_runs_by_batsman.head(5))
+
+Sample Output and Visualization:
+1. Matches won by CSK: 11
+2. Players with role containing Batsman: 20
+3. Deliveries with runs > 4: 14
+4. Top 5 batsmen by total runs:
+   - Rohit Sharma: 43
+   - Kohli: 36
+   - Russell: 26
+   - MS Dhoni: 26
+   - Raina: 24
+5. Team with most wins: MI (13 wins)
+6. Average runs per match: 4.07
+7. Visualization file generated: ipl_analysis_plots.png
+
+Conclusion:
+The project successfully demonstrates complete IPL dataset analysis using pandas. Rohit Sharma emerged as the top run-scorer in the given data, MI had the highest number of wins, and the computed average runs per match was 4.07 based on delivery-level aggregation.
+
+Future Scope:
+1. Add season-wise trend analysis for team and player performance.
+2. Include strike rate, economy rate, and other advanced cricket metrics.
+3. Build an interactive dashboard using Streamlit or Power BI.
+4. Integrate larger IPL datasets for deeper and more realistic insights.
+
+References:
+1. Pandas Documentation: https://pandas.pydata.org/docs/
+2. Matplotlib Documentation: https://matplotlib.org/stable/contents.html
+3. Seaborn Documentation: https://seaborn.pydata.org/
+4. IPL datasets used in this project: matches.csv, players.csv, deliveries.csv

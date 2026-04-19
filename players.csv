@@ -1,0 +1,51 @@
+player_id,player_name,team,role
+1,Rohit Sharma,MI,Batsman
+2,Hardik Pandya,MI,All-rounder
+3,Jasprit Bumrah,MI,Bowler
+4,MS Dhoni,CSK,Wicketkeeper
+5,Ravindra Jadeja,CSK,All-rounder
+6,Suresh Raina,CSK,Batsman
+7,Virat Kohli,RCB,Batsman
+8,AB de Villiers,RCB,Batsman
+9,Yuzvendra Chahal,RCB,Bowler
+10,Andre Russell,KKR,All-rounder
+11,Dinesh Karthik,KKR,Wicketkeeper
+12,Sunil Narine,KKR,All-rounder
+13,Rishabh Pant,DC,Wicketkeeper
+14,Shreyas Iyer,DC,Batsman
+15,Kagiso Rabada,DC,Bowler
+16,Player16,MI,Batsman
+17,Player17,MI,Bowler
+18,Player18,MI,All-rounder
+19,Player19,CSK,Batsman
+20,Player20,CSK,Bowler
+21,Player21,CSK,All-rounder
+22,Player22,RCB,Batsman
+23,Player23,RCB,Bowler
+24,Player24,RCB,All-rounder
+25,Player25,KKR,Batsman
+26,Player26,KKR,Bowler
+27,Player27,KKR,All-rounder
+28,Player28,DC,Batsman
+29,Player29,DC,Bowler
+30,Player30,DC,All-rounder
+31,Player31,MI,Batsman
+32,Player32,MI,Bowler
+33,Player33,CSK,Batsman
+34,Player34,CSK,Bowler
+35,Player35,RCB,Batsman
+36,Player36,RCB,Bowler
+37,Player37,KKR,Batsman
+38,Player38,KKR,Bowler
+39,Player39,DC,Batsman
+40,Player40,DC,Bowler
+41,Player41,MI,Batsman
+42,Player42,CSK,Batsman
+43,Player43,RCB,Batsman
+44,Player44,KKR,Batsman
+45,Player45,DC,Batsman
+46,Player46,MI,Bowler
+47,Player47,CSK,Bowler
+48,Player48,RCB,Bowler
+49,Player49,KKR,Bowler
+50,Player50,DC,Bowler

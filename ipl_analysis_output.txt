@@ -1,0 +1,22 @@
+IPL Data Analysis - Output Summary
+Date: 2026-04-19
+
+1) Matches won by CSK: 11
+2) Players with role containing 'Batsman': 20
+3) Deliveries with runs > 4: 14
+
+4) Top 5 batsmen by total runs:
+   - Rohit Sharma: 43
+   - Kohli: 36
+   - Russell: 26
+   - MS Dhoni: 26
+   - Raina: 24
+
+5) Team with most wins: MI (13 wins)
+6) Average runs per match: 4.07
+
+Generated visualization:
+- ipl_analysis_plots.png
+
+Conclusion:
+Rohit Sharma is the top scorer in this dataset, MI is the most successful team by wins, and the average match scoring trend in the provided sample is 4.07 runs per match (based on deliveries aggregation per match).

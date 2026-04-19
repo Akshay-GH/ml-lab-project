@@ -1,0 +1,51 @@
+delivery_id,match_id,batsman,bowler,runs
+1,1,Rohit Sharma,Chahal,4
+2,1,Rohit Sharma,Chahal,6
+3,1,Hardik Pandya,Narine,2
+4,2,Virat Kohli,Rabada,4
+5,2,AB de Villiers,Rabada,6
+6,3,MS Dhoni,Bumrah,1
+7,3,Raina,Bumrah,4
+8,4,Rohit Sharma,Chahal,3
+9,5,Russell,Jadeja,6
+10,6,Pant,Bumrah,2
+11,7,Kohli,Jadeja,4
+12,8,Rohit Sharma,Narine,6
+13,9,MS Dhoni,Rabada,3
+14,10,Russell,Chahal,6
+15,11,Raina,Bumrah,2
+16,12,Kohli,Rabada,4
+17,13,Rohit Sharma,Narine,1
+18,14,MS Dhoni,Chahal,6
+19,15,Iyer,Bumrah,3
+20,16,Kohli,Jadeja,4
+21,17,Raina,Narine,2
+22,18,Pant,Bumrah,6
+23,19,Kohli,Jadeja,1
+24,20,Russell,Rabada,4
+25,21,Rohit Sharma,Chahal,6
+26,22,Kohli,Narine,2
+27,23,MS Dhoni,Bumrah,4
+28,24,Rohit Sharma,Chahal,3
+29,25,Raina,Narine,6
+30,26,Pant,Bumrah,1
+31,27,Kohli,Jadeja,4
+32,28,Rohit Sharma,Narine,6
+33,29,MS Dhoni,Rabada,2
+34,30,Russell,Chahal,4
+35,31,Raina,Bumrah,3
+36,32,Kohli,Rabada,6
+37,33,Rohit Sharma,Narine,2
+38,34,MS Dhoni,Chahal,4
+39,35,Iyer,Bumrah,1
+40,36,Kohli,Jadeja,6
+41,37,Raina,Narine,3
+42,38,Pant,Bumrah,4
+43,39,Kohli,Jadeja,2
+44,40,Russell,Rabada,6
+45,41,Rohit Sharma,Chahal,4
+46,42,Kohli,Narine,3
+47,43,MS Dhoni,Bumrah,6
+48,44,Rohit Sharma,Chahal,2
+49,45,Raina,Narine,4
+50,46,Pant,Bumrah,3
